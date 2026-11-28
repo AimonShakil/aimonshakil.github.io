@@ -1,0 +1,839 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aimon — AI Engineer &amp; HR Professional</title>
+    <meta
+      name="description"
+      content="Personal portfolio of Aimon, an AI engineer and HR practitioner based in Islamabad building AI agents, modular skills, and business integrations."
+    />
+    <meta property="og:title" content="Aimon — AI Engineer &amp; HR Professional" />
+    <meta
+      property="og:description"
+      content="Personal portfolio of Aimon, an AI engineer and HR practitioner based in Islamabad building AI agents, modular skills, and business integrations."
+    />
+    <meta property="og:type" content="website" />
+    <!-- Site address: change these 3 URLs if you move to a custom domain -->
+    <link rel="canonical" href="https://aimonshakil.github.io/aimon-v1/" />
+    <meta property="og:url" content="https://aimonshakil.github.io/aimon-v1/" />
+    <meta property="og:image" content="https://aimonshakil.github.io/aimon-v1/assets/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="hi, aimon here. AI Engineer &amp; HR Professional" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#0a192f" />
+    <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=NTR&family=Space+Grotesk:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>document.documentElement.classList.add("js");</script>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#home">Skip to content</a>
+
+    <!-- 1. Top Navbar -->
+    <header class="site-header" id="site-header">
+      <div class="nav-inner">
+        <a href="#home" class="brand-name">Aimon</a>
+
+        <nav class="nav-desktop" aria-label="Primary navigation">
+          <ul class="nav-links">
+            <li><a href="#home" class="nav-link">Home</a></li>
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#experience" class="nav-link">Experience</a></li>
+            <li><a href="#projects" class="nav-link">Projects</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="nav-actions">
+          <div class="nav-socials" aria-label="Social links">
+            <a
+              href="mailto:aimon.s@hotmail.com"
+              class="icon-link"
+              aria-label="Email Aimon"
+              title="Email Aimon"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2" />
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+              </svg>
+            </a>
+            <a
+              href="https://www.linkedin.com/in/aimon-shakeel/"
+              class="icon-link"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Aimon on LinkedIn"
+              title="LinkedIn"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                <rect x="2" y="9" width="4" height="12" />
+                <circle cx="4" cy="4" r="2" />
+              </svg>
+            </a>
+            <a
+              href="https://github.com/AimonShakil"
+              class="icon-link"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Aimon on GitHub"
+              title="GitHub"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4" />
+                <path d="M9 18c-4.51 2-5-2-7-2" />
+              </svg>
+            </a>
+          </div>
+
+          <button
+            type="button"
+            class="hamburger-btn"
+            id="hamburger-btn"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+            aria-controls="mobile-menu"
+          >
+            <span class="hamburger-box" aria-hidden="true">
+              <span class="hamburger-line"></span>
+              <span class="hamburger-line"></span>
+              <span class="hamburger-line"></span>
+            </span>
+          </button>
+        </div>
+      </div>
+
+      <div class="mobile-menu" id="mobile-menu" hidden>
+        <ul class="mobile-nav-links">
+          <li><a href="#home" class="mobile-nav-link">Home</a></li>
+          <li><a href="#about" class="mobile-nav-link">About</a></li>
+          <li><a href="#experience" class="mobile-nav-link">Experience</a></li>
+          <li><a href="#projects" class="mobile-nav-link">Projects</a></li>
+          <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+        </ul>
+        <div class="mobile-socials">
+          <a
+            href="mailto:aimon.s@hotmail.com"
+            class="icon-link"
+            aria-label="Email Aimon"
+          >
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="4" width="20" height="16" rx="2" />
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+            </svg>
+          </a>
+          <a
+            href="https://www.linkedin.com/in/aimon-shakeel/"
+            class="icon-link"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Aimon on LinkedIn"
+          >
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+              <rect x="2" y="9" width="4" height="12" />
+              <circle cx="4" cy="4" r="2" />
+            </svg>
+          </a>
+          <a
+            href="https://github.com/AimonShakil"
+            class="icon-link"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Aimon on GitHub"
+          >
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4" />
+              <path d="M9 18c-4.51 2-5-2-7-2" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- 2. Hero / Intro -->
+      <section class="hero-section" id="home">
+        <div class="container hero-grid">
+          <div class="hero-portrait-col">
+            <div class="ascii-frame">
+              <canvas
+                id="ascii-canvas"
+                aria-label="Interactive ASCII portrait of Aimon"
+                role="img"
+              ></canvas>
+            </div>
+          </div>
+
+          <div class="hero-content-col">
+            <h1 class="hero-title" aria-label="hi, aimon here.">
+              <span id="typed-prefix"></span><span id="typed-name" class="accent"></span><span id="typed-suffix"></span><span class="typed-cursor" aria-hidden="true">|</span>
+            </h1>
+
+            <p class="hero-description" id="hero-description">
+              AI engineer and HR practitioner based in Islamabad. I build AI
+              agents and integrations that make businesses work faster. My
+              favourite bugs are the human ones.
+            </p>
+
+            <div class="hero-cta-wrap" id="hero-cta-wrap">
+              <a href="mailto:aimon.s@hotmail.com" class="btn-outline">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2" y="4" width="20" height="16" rx="2" />
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                </svg>
+                <span>Say hi!</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. About -->
+      <section class="section reveal-section" id="about">
+        <div class="container">
+          <h2 class="section-heading">
+            <span class="heading-slash" aria-hidden="true">/</span>
+            <span>about me</span>
+            <span class="heading-line" aria-hidden="true"></span>
+          </h2>
+
+          <div class="about-grid">
+            <div class="about-text">
+              <p>
+                I am currently the <strong class="highlight-text">HR Tech &amp; AI Systems Manager</strong> at
+                <a
+                  href="https://solf.org.pk/"
+                  class="inline-link"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >SoLF</a>,
+                where I build <strong class="highlight-text">HR AI solutions</strong>
+                that make <strong class="highlight-text">SoLF Search</strong> work for
+                humans. I am also training as an
+                <strong class="highlight-text">Agentic AI engineer</strong> through
+                <a
+                  href="https://panaversity.org/"
+                  class="inline-link"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >Panaversity</a>.
+              </p>
+
+              <p class="skills-intro">
+                Here are some technologies and skills I have been working with:
+              </p>
+
+              <ul class="skills-grid">
+                <li class="stagger-item">Python</li>
+                <li class="stagger-item">OpenAI Agents SDK</li>
+                <li class="stagger-item">Model Context Protocol (MCP)</li>
+                <li class="stagger-item">RAG pipelines</li>
+                <li class="stagger-item">Prompt engineering</li>
+                <li class="stagger-item">Google Workspace automation</li>
+                <li class="stagger-item">HRIS &amp; ATS tools</li>
+                <li class="stagger-item">Talent acquisition</li>
+              </ul>
+            </div>
+
+            <div class="about-photo-wrap">
+              <div class="about-photo-card">
+                <img
+                  src="./assets/me.webp"
+                  alt="Portrait of Aimon"
+                  width="600"
+                  height="800"
+                  class="about-photo"
+                  loading="lazy"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Experience -->
+      <section class="section reveal-section" id="experience">
+        <div class="container">
+          <h2 class="section-heading">
+            <span class="heading-slash" aria-hidden="true">/</span>
+            <span>experience</span>
+            <span class="heading-line" aria-hidden="true"></span>
+          </h2>
+
+          <div class="experience-layout">
+            <div class="tab-list" role="tablist" aria-label="Experience organisations">
+              <button
+                type="button"
+                class="tab-btn active"
+                role="tab"
+                id="tab-solf"
+                aria-selected="true"
+                aria-controls="panel-solf"
+                data-tab="solf"
+              >
+                SoLF
+              </button>
+              <button
+                type="button"
+                class="tab-btn"
+                role="tab"
+                id="tab-panaversity"
+                aria-selected="false"
+                aria-controls="panel-panaversity"
+                data-tab="panaversity"
+              >
+                Panaversity
+              </button>
+            </div>
+
+            <div class="tab-panels">
+              <div
+                class="tab-panel active"
+                role="tabpanel"
+                id="panel-solf"
+                aria-labelledby="tab-solf"
+              >
+                <h3 class="role-title">
+                  <strong class="highlight-text">HR Tech &amp; AI Systems Manager</strong>
+                  <span class="role-org">
+                    @
+                    <a
+                      href="https://solf.org.pk/"
+                      class="inline-link"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >SoLF</a>
+                  </span>
+                </h3>
+                <p class="role-meta">Islamabad · People Operations &amp; HR AI Systems</p>
+                <ul class="role-bullets">
+                  <li class="stagger-item">
+                    Build internal <strong class="highlight-text">HR AI solutions</strong>
+                    that make <strong class="highlight-text">SoLF Search</strong>
+                    intuitive and reliable for real teams.
+                  </li>
+                  <li class="stagger-item">
+                    Lead end-to-end <strong class="highlight-text">talent acquisition</strong>,
+                    HRIS &amp; ATS workflows, and human-centered people processes.
+                  </li>
+                  <li class="stagger-item">
+                    Ship <strong class="highlight-text">Google Workspace automations</strong>
+                    and policy intelligence tooling that remove repetitive manual
+                    overhead.
+                  </li>
+                </ul>
+              </div>
+
+              <div
+                class="tab-panel"
+                role="tabpanel"
+                id="panel-panaversity"
+                aria-labelledby="tab-panaversity"
+                hidden
+              >
+                <h3 class="role-title">
+                  Agentic AI Engineer (Training)
+                  <span class="role-org">
+                    @
+                    <a
+                      href="https://panaversity.org/"
+                      class="inline-link"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >Panaversity</a>
+                  </span>
+                </h3>
+                <p class="role-meta">Agentic AI Track · Autonomous Agents &amp; Tooling</p>
+                <ul class="role-bullets">
+                  <li class="stagger-item">
+                    Architect reusable <strong class="highlight-text">Agent Skills</strong>
+                    and modular workflows using Python, OpenAI Agents SDK, and MCP.
+                  </li>
+                  <li class="stagger-item">
+                    Build <strong class="highlight-text">RAG pipelines</strong> and
+                    enterprise policy intelligence studios anchored in Knowledge
+                    Systems of Record (KSoR).
+                  </li>
+                  <li class="stagger-item">
+                    Apply the <strong class="highlight-text">PRIMM-AI+ method</strong>
+                    (predict, run, investigate, modify, make) to craft reliable
+                    agent-driven mailroom and newsletter workflows.
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Highlights & Proof -->
+      <section class="section reveal-section highlights-section" id="highlights">
+        <div class="container">
+          <h2 class="section-heading">
+            <span class="heading-slash" aria-hidden="true">/</span>
+            <span>highlights</span>
+            <span class="heading-line" aria-hidden="true"></span>
+          </h2>
+
+          <div class="highlights-grid">
+            <div class="highlight-card stagger-item">
+              <p class="highlight-metric">10+ years</p>
+              <p class="highlight-label">
+                HR across INGOs, public sector and private companies
+              </p>
+            </div>
+
+            <div class="highlight-card stagger-item">
+              <p class="highlight-metric">Silver Medallist</p>
+              <p class="highlight-label">MHRM, SZABIST</p>
+            </div>
+
+            <div class="highlight-card stagger-item">
+              <p class="highlight-metric">HR &times; AI</p>
+              <p class="highlight-label">
+                Modular agent skills, KSoR email studio &amp; PRIMM-AI+ mailroom
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. Projects -->
+      <section class="section reveal-section" id="projects">
+        <div class="container">
+          <h2 class="section-heading">
+            <span class="heading-slash" aria-hidden="true">/</span>
+            <span>projects</span>
+            <span class="heading-line" aria-hidden="true"></span>
+          </h2>
+
+          <div
+            class="spotlight-wrapper"
+            role="region"
+            aria-roledescription="carousel"
+            aria-label="Featured projects"
+            id="project-carousel"
+            tabindex="0"
+          >
+            <div class="spotlight-carousel">
+              <div class="spotlight-track" id="spotlight-track">
+                <article class="spotlight-slide" aria-hidden="false">
+                  <img
+                    src="./assets/project-agent-skills.webp"
+                    width="1376"
+                    height="768"
+                    alt="Design Domain Skills preview"
+                    class="spotlight-img"
+                  />
+                  <div class="spotlight-scrim" aria-hidden="true"></div>
+                  <div class="spotlight-caption">
+                    <h3 class="spotlight-title">design domain skills</h3>
+                    <p class="spotlight-desc">
+                      Modular Agent Skills that teach AI agents to do real work.
+                    </p>
+                    <p class="spotlight-tech">PYTHON · RAG · AGENT SKILLS</p>
+                    <div class="spotlight-actions">
+                      <a
+                        href="https://github.com/AimonShakil/as-agent-skills"
+                        class="spotlight-link"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label="Design Domain Skills on GitHub"
+                        title="View on GitHub"
+                      >
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                          <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4" />
+                          <path d="M9 18c-4.51 2-5-2-7-2" />
+                        </svg>
+                      </a>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="spotlight-slide" aria-hidden="true" inert>
+                  <img
+                    src="./assets/project-email-studio.webp"
+                    width="1376"
+                    height="768"
+                    alt="Laxisource HR Email Studio preview"
+                    class="spotlight-img"
+                    loading="lazy"
+                  />
+                  <div class="spotlight-scrim" aria-hidden="true"></div>
+                  <div class="spotlight-caption">
+                    <h3 class="spotlight-title">lexisource hr email studio</h3>
+                    <p class="spotlight-desc">
+                      Email campaign studio for KSoR enterprise policy intelligence.
+                    </p>
+                    <p class="spotlight-tech">SKILLS · AGENTS · KSOR</p>
+                    <div class="spotlight-actions">
+                      <a
+                        href="https://github.com/AimonShakil/KSOR-email-studio"
+                        class="spotlight-link"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label="Laxisource HR Email Studio on GitHub"
+                        title="View on GitHub"
+                      >
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                          <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4" />
+                          <path d="M9 18c-4.51 2-5-2-7-2" />
+                        </svg>
+                      </a>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="spotlight-slide" aria-hidden="true" inert>
+                  <img
+                    src="./assets/project-mailroom.webp"
+                    width="1376"
+                    height="768"
+                    alt="Laxisource Mailroom preview"
+                    class="spotlight-img"
+                    loading="lazy"
+                  />
+                  <div class="spotlight-scrim" aria-hidden="true"></div>
+                  <div class="spotlight-caption">
+                    <h3 class="spotlight-title">laxisource mailroom</h3>
+                    <p class="spotlight-desc">
+                      PRIMM-AI+ newsletter workflow built for tailored client updates.
+                    </p>
+                    <p class="spotlight-tech">AI AGENTS · PRIMM-AI+</p>
+                    <div class="spotlight-actions">
+                      <a
+                        href="https://github.com/AimonShakil/laxisource-mailroom"
+                        class="spotlight-link"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label="Laxisource Mailroom on GitHub"
+                        title="View on GitHub"
+                      >
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                          <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4" />
+                          <path d="M9 18c-4.51 2-5-2-7-2" />
+                        </svg>
+                      </a>
+                    </div>
+                  </div>
+                </article>
+              </div>
+
+              <button
+                type="button"
+                class="carousel-arrow carousel-prev"
+                id="carousel-prev"
+                aria-label="Previous project"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="15 18 9 12 15 6" />
+                </svg>
+              </button>
+
+              <button
+                type="button"
+                class="carousel-arrow carousel-next"
+                id="carousel-next"
+                aria-label="Next project"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="9 18 15 12 9 6" />
+                </svg>
+              </button>
+            </div>
+
+            <div class="carousel-indicators" role="group" aria-label="Select project slide">
+              <button
+                type="button"
+                class="carousel-indicator active"
+                data-slide="0"
+                aria-label="Show Design Domain Skills"
+                aria-current="true"
+              ></button>
+              <button
+                type="button"
+                class="carousel-indicator"
+                data-slide="1"
+                aria-label="Show Laxisource HR Email Studio"
+                aria-current="false"
+              ></button>
+              <button
+                type="button"
+                class="carousel-indicator"
+                data-slide="2"
+                aria-label="Show Laxisource Mailroom"
+                aria-current="false"
+              ></button>
+            </div>
+          </div>
+
+          <div class="projects-grid">
+            <article class="project-card stagger-item">
+              <div class="project-card-top">
+                <span class="folder-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z" />
+                  </svg>
+                </span>
+                <div class="project-links">
+                  <a
+                    href="https://github.com/AimonShakil/as-agent-skills"
+                    class="project-ext-link"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Design Domain Skills on GitHub"
+                    title="View on GitHub"
+                  >
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4" />
+                      <path d="M9 18c-4.51 2-5-2-7-2" />
+                    </svg>
+                  </a>
+                </div>
+              </div>
+              <h3 class="project-title">
+                <a
+                  href="https://github.com/AimonShakil/as-agent-skills"
+                  class="project-title-link"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Design Domain Skills
+                </a>
+              </h3>
+              <p class="project-desc">
+                Teach your AI agents to do real work. A curated collection of
+                modular Agent Skills—reusable, autonomous units of intelligence
+                for General Agents.
+              </p>
+              <ul class="project-tags">
+                <li>Python</li>
+                <li>RAG</li>
+                <li>Agent Skills</li>
+              </ul>
+            </article>
+
+            <article class="project-card stagger-item">
+              <div class="project-card-top">
+                <span class="folder-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z" />
+                  </svg>
+                </span>
+                <div class="project-links">
+                  <a
+                    href="https://github.com/AimonShakil/KSOR-email-studio"
+                    class="project-ext-link"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Laxisource HR Email Studio on GitHub"
+                    title="View on GitHub"
+                  >
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4" />
+                      <path d="M9 18c-4.51 2-5-2-7-2" />
+                    </svg>
+                  </a>
+                </div>
+              </div>
+              <h3 class="project-title">
+                <a
+                  href="https://github.com/AimonShakil/KSOR-email-studio"
+                  class="project-title-link"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Laxisource HR Email Studio
+                </a>
+              </h3>
+              <p class="project-desc">
+                An email marketing studio for planning and drafting campaigns
+                for Laxisource HR, the Knowledge System of Record (KSoR) for
+                enterprise policy intelligence.
+              </p>
+              <ul class="project-tags">
+                <li>Skills</li>
+                <li>Agents</li>
+                <li>KSoR</li>
+              </ul>
+            </article>
+
+            <article class="project-card stagger-item">
+              <div class="project-card-top">
+                <span class="folder-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z" />
+                  </svg>
+                </span>
+                <div class="project-links">
+                  <a
+                    href="https://github.com/AimonShakil/laxisource-mailroom"
+                    class="project-ext-link"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Laxisource Mailroom on GitHub"
+                    title="View on GitHub"
+                  >
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4" />
+                      <path d="M9 18c-4.51 2-5-2-7-2" />
+                    </svg>
+                  </a>
+                </div>
+              </div>
+              <h3 class="project-title">
+                <a
+                  href="https://github.com/AimonShakil/laxisource-mailroom"
+                  class="project-title-link"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Laxisource Mailroom
+                </a>
+              </h3>
+              <p class="project-desc">
+                Built with the PRIMM-AI+ method—predict, run, investigate,
+                modify, make—to compose and deliver tailored newsletters to
+                subscribers and clients.
+              </p>
+              <ul class="project-tags">
+                <li>AI Agents</li>
+                <li>PRIMM-AI+</li>
+                <li>Automation</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. Contact -->
+      <section class="section reveal-section contact-section" id="contact">
+        <div class="container">
+          <h2 class="section-heading">
+            <span class="heading-slash" aria-hidden="true">/</span>
+            <span>contact</span>
+            <span class="heading-line" aria-hidden="true"></span>
+          </h2>
+
+          <div class="contact-box">
+            <h3 class="contact-headline">Let&rsquo;s build something.</h3>
+            <p class="contact-lead">
+              Open to AI engineering and FDE roles, and HR &times; AI projects.
+            </p>
+
+            <div class="contact-email-row">
+              <span class="contact-email" id="contact-email">aimon.s@hotmail.com</span>
+              <button
+                type="button"
+                class="btn-outline btn-copy"
+                id="copy-email-btn"
+                aria-live="polite"
+              >
+                Copy Email
+              </button>
+            </div>
+
+            <div class="contact-actions">
+              <a href="mailto:aimon.s@hotmail.com" class="btn-outline">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2" y="4" width="20" height="16" rx="2" />
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                </svg>
+                <span>Say hi!</span>
+              </a>
+
+              <div class="contact-socials" aria-label="Contact social links">
+                <a
+                  href="https://www.linkedin.com/in/aimon-shakeel/"
+                  class="icon-link"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Aimon on LinkedIn"
+                  title="LinkedIn"
+                >
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                    <rect x="2" y="9" width="4" height="12" />
+                    <circle cx="4" cy="4" r="2" />
+                  </svg>
+                </a>
+                <a
+                  href="https://github.com/AimonShakil"
+                  class="icon-link"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Aimon on GitHub"
+                  title="GitHub"
+                >
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4" />
+                    <path d="M9 18c-4.51 2-5-2-7-2" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- 6. Footer / Credits -->
+    <footer class="site-footer">
+      <div class="footer-socials" aria-label="Footer social links">
+        <a
+          href="mailto:aimon.s@hotmail.com"
+          class="icon-link"
+          aria-label="Email Aimon"
+          title="Email Aimon"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="4" width="20" height="16" rx="2" />
+            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+          </svg>
+        </a>
+        <a
+          href="https://www.linkedin.com/in/aimon-shakeel/"
+          class="icon-link"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Aimon on LinkedIn"
+          title="LinkedIn"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+            <rect x="2" y="9" width="4" height="12" />
+            <circle cx="4" cy="4" r="2" />
+          </svg>
+        </a>
+        <a
+          href="https://github.com/AimonShakil"
+          class="icon-link"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Aimon on GitHub"
+          title="GitHub"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4" />
+            <path d="M9 18c-4.51 2-5-2-7-2" />
+          </svg>
+        </a>
+      </div>
+      <p class="footer-credit">
+        Built and designed by <span class="footer-accent">Aimon</span>. &copy;
+        <span id="footer-year">2026</span>
+      </p>
+    </footer>
+
+    <script src="./script.js" defer></script>
+  </body>
+</html>
