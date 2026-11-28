@@ -19,8 +19,8 @@
 1. Clone the repository
 
    ```sh
-   git clone https://github.com/AimonShakil/aimon-v1.git
-   cd aimon-v1
+   git clone https://github.com/AimonShakil/aimonshakil.github.io.git
+   cd aimonshakil.github.io
    ```
 
 2. Start a local server (the ASCII portrait needs one, since browsers block reading image pixels from a double-clicked file)
@@ -37,7 +37,7 @@
 
 No build needed. Upload the root folder (`index.html`, `styles.css`, `script.js`, `assets/`) to GitHub Pages, Netlify or Vercel.
 
-The site address is set in three `<meta>`/`<link>` tags near the top of `index.html` (canonical, `og:url`, `og:image`). It currently points to `https://aimonshakil.github.io/aimon-v1/`; update those three URLs if you deploy somewhere else so link previews show the right image.
+The site address is set in three `<meta>`/`<link>` tags near the top of `index.html` (canonical, `og:url`, `og:image`). It currently points to `https://aimonshakil.github.io/`; update those three URLs if you deploy somewhere else so link previews show the right image.
 
 ## 🖼 images
 
